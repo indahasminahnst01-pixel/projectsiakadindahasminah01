@@ -1,0 +1,31 @@
+{
+    "sqltools.connections": [
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3306,
+            "driver": "PostgreSQL",
+            "name": "SIAKAD UCA",
+            "group": "localhost",
+            "username": "root",
+            "database": "db_akademik",
+            "password": ""
+        },
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3306,
+            "driver": "MySQL",
+            "name": "SIAKAD UCA",
+            "database": "db_akademik",
+            "username": "root",
+            "password": ""
+        }
+    ]
+}
